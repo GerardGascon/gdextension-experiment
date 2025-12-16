@@ -1,1 +1,7 @@
 ﻿.idea/
+
+*.dblite
+*.obj
+*.dll
+*.exp
+*.lib
